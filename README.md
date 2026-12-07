@@ -37,14 +37,14 @@ Melhorar a documentação técnica da integração de códigos de barras, corrig
 | [03-requisitos](03-requisitos/README.md) | Requisitos, histórias e cenários | Publicado; revisar |
 | [04-uml](04-uml/README.md) | Diagramas e correspondências com o código | Publicado; revisar |
 | [05-evolucao](05-evolucao/README.md) | Histórico, proposta, MVP e análise de impacto | Publicado; revisar |
-| [06-implementacao](06-implementacao/README.md) | Alteração, verificações, commits, PR e revisão | Intervenção publicada; revisão formal pendente |
+| [06-implementacao](06-implementacao/README.md) | Alteração, verificações, commits, PR e revisão | Concluído: intervenção revisada e integrada |
 | [07-etica](07-etica/README.md) | Questões éticas e responsabilidade | Redigido; revisar |
-| [08-ia](08-ia/ia.md) | Registro do uso de IA | Em elaboração |
+| [08-ia](08-ia/ia.md) | Registro do uso de IA | Registrado; conferência final pela dupla |
 | Apresentação | Slides e roteiro | Pendente |
 
 ## Instruções para consultar a intervenção
 
-A alteração foi realizada no fork, na branch `docs/barcode-improvement`, comparada à branch `baseline-1.7.2`. O arquivo alterado é `docs/docs/barcodes/custom.md`. Consulte o [pull request #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1) e as [evidências da implementação](06-implementacao/README.md). A revisão formal pelo outro integrante ainda não está registrada no GitHub.
+A alteração foi realizada no fork, na branch `docs/barcode-improvement`, comparada à branch `baseline-1.7.2`. O arquivo alterado é `docs/docs/barcodes/custom.md`. Consulte o [pull request #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1) e as [evidências da implementação](06-implementacao/README.md). O PR foi aprovado por Pedro Coelho (DuarteCPedro) e integrado à branch `baseline-1.7.2`. Consulte o [commit de merge](https://github.com/faelpereira10/InvenTree-COPY-/commit/a5e9067be5cf9c0597365a4618e4117d9e68beac).
 
 Não é necessário executar o servidor para consultar a alteração documental. A validação documental por inspeção estática está registrada na seção 7. Não há execução de testes funcionais confirmada.
 

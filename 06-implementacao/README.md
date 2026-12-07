@@ -10,7 +10,7 @@ Foi atualizado o arquivo `docs/docs/barcodes/custom.md`, corrigindo a referênci
 - [Fork](https://github.com/faelpereira10/InvenTree-COPY-)
 - [Branch de referência](https://github.com/faelpereira10/InvenTree-COPY-/tree/baseline-1.7.2): commit `7a137c8947e5c781d2f4a28b2ae55acbc2af054e`.
 - [Branch de trabalho](https://github.com/faelpereira10/InvenTree-COPY-/tree/docs/barcode-improvement).
-- [Pull request #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1): aberto, com destino a baseline-1.7.2, sem merge realizado no momento da consulta.
+- [Pull request #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1): aprovado e integrado à branch `baseline-1.7.2`.
 - [Diff completo](https://github.com/faelpereira10/InvenTree-COPY-/pull/1/files): 1 arquivo alterado, 41 linhas adicionadas e 3 removidas.
 
 ## Commits da intervenção
@@ -32,3 +32,14 @@ Consultar [testes e evidências](testes_evidencias.md). A inspeção documental 
 - [x] Dois commits e pull request.
 - [x] Revisão formal pelo outro integrante.
 
+
+- [x] Merge concluído.
+
+## Revisão e integração
+
+Pedro Coelho (`DuarteCPedro`) registrou uma revisão com estado **APPROVED** em 06/12/2026 às 22:10:42 (horário de Brasília). O PR foi integrado em 06/12/2026 às 22:11:20, conforme os registros do GitHub.
+
+- [Aprovação e histórico do PR](https://github.com/faelpereira10/InvenTree-COPY-/pull/1)
+- [Commit de merge — a5e9067](https://github.com/faelpereira10/InvenTree-COPY-/commit/a5e9067be5cf9c0597365a4618e4117d9e68beac)
+
+A intervenção experimental está concluída. A aprovação refere-se à alteração documental; não comprova execução de testes funcionais.

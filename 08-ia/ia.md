@@ -25,7 +25,7 @@ As alternativas de criar funcionalidades de estoque, alterar mensagens da interf
 
 ## Verificação
 
-A IA consultou arquivos reais do fork no commit de referência, especialmente version.py, custom.md, api.py, BarcodeScanDialog.tsx e test_barcode.py. Rafael apresentou a saída do terminal confirmando as branches e o commit de referência. A dupla ainda deve revisar as afirmações, verificar as referências e registrar as verificações finais e a revisão humana.
+A IA consultou arquivos reais do fork no commit de referência, especialmente version.py, custom.md, api.py, BarcodeScanDialog.tsx e test_barcode.py. Rafael apresentou a saída do terminal confirmando as branches e o commit de referência. A dupla deve conferir as afirmações e referências da investigação. A revisão humana da intervenção foi posteriormente confirmada no GitHub.
 
 Não foram executados testes do software pela IA. Este registro deverá ser atualizado conforme o trabalho evoluir.
 
@@ -43,6 +43,14 @@ Não foram executados testes do software pela IA. Este registro deverá ser atua
 
 **Resultado utilizado:** instruções para alterar o arquivo custom.md, exemplo HTTP e descrição da lógica de seleção dos plugins, além de comandos Git e organização das evidências.
 
-**Verificação:** Rafael publicou as alterações em dois commits. A IA consultou o diff real, o serializer, o código da API, a documentação de autenticação e os testes existentes. A comparação confirmou o escopo documental. Não foram executados testes funcionais; a revisão formal de Pedro não foi encontrada no GitHub.
+**Verificação:** Rafael publicou as alterações em dois commits. A IA consultou o diff real, o serializer, o código da API, a documentação de autenticação e os testes existentes. A comparação confirmou o escopo documental. Não foram executados testes funcionais; na consulta inicial, a revisão formal de Pedro ainda não constava no GitHub.
 
 **Resultado descartado/ajustado:** não se considerou a indicação de revisão marcada na descrição do PR como comprovação de uma review formal. Não foram registradas execuções de testes inexistentes.
+
+## Encerramento da intervenção
+
+**Prompt:** "foi feita o approve pull request e merge".
+
+**Verificação:** a IA consultou o [PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1) e sua lista de reviews, confirmando a aprovação de Pedro Coelho (`DuarteCPedro`) e o [commit de merge](https://github.com/faelpereira10/InvenTree-COPY-/commit/a5e9067be5cf9c0597365a4618e4117d9e68beac) na branch de referência. A documentação acadêmica foi atualizada para refletir os registros reais. A IA não realizou a aprovação nem o merge e não alterou o fork.
+
+O registro desta intervenção está completo. A dupla deve conferir se há outros usos de IA anteriores que ainda precisem ser incluídos.

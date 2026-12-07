@@ -21,4 +21,8 @@ Inspeção estática do diff do [pull request #1](https://github.com/faelpereira
 
 ## Limitações
 
-O exemplo de requisição é ilustrativo e depende de token, permissões e item válidos. Os testes existentes foram consultados como evidência de contrato, não executados. Não foi confirmada execução de CI nem renderização pelo gerador de documentação. A inspeção foi auxiliada por IA; a revisão humana continua necessária.
+O exemplo de requisição é ilustrativo e depende de token, permissões e item válidos. Os testes existentes foram consultados como evidência de contrato, não executados. Não foi confirmada execução de CI nem renderização pelo gerador de documentação. A inspeção foi auxiliada por IA; a revisão formal da intervenção foi registrada por Pedro Coelho no [PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1), posteriormente integrado.
+
+## Resultado final
+
+O GitHub confirma a aprovação de `DuarteCPedro` e o [merge](https://github.com/faelpereira10/InvenTree-COPY-/commit/a5e9067be5cf9c0597365a4618e4117d9e68beac) na branch `baseline-1.7.2`. Não há execução de testes funcionais confirmada.
