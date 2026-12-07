@@ -64,3 +64,9 @@ O registro desta intervenção está completo. A dupla deve conferir se há outr
 **Resultados ajustados:** histórico de códigos de barras e transferência de item fora de estoque condicionados às configurações; cardinalidades opcionais; distinção entre personas inferidas e entrevistas; distinção entre estatísticas históricas originais e dados recalculados. Nenhuma execução de testes foi alegada.
 
 **Verificação:** referências concretas nos documentos e [registro de revisão final](../revisao_final.md). A IA fez inspeção estática; cabe à dupla reproduzir os números históricos, conferir o conteúdo e validar a renderização dos diagramas antes da entrega.
+
+## Sincronização dos documentos da dupla
+
+**Objetivo:** reproduzir os sete arquivos das pastas 01-discovery, 02-processo e 03-requisitos exatamente como fornecidos por Rafael e publicados por Pedro.
+
+**Resultado e verificação:** cópia integral dos arquivos do [commit de origem](https://github.com/DuarteCPedro/TRABALHO-CSI412-26-2/commit/cf80cca84af928172d471099d3ccefc58d0be8b3), reorganização dos caminhos e ajuste dos links internos. As complementações técnicas anteriores que não fazem parte dos textos escolhidos foram preservadas no histórico Git e as ressalvas registradas em [revisao_final.md](../revisao_final.md).

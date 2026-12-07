@@ -1,7 +1,5 @@
 # Histórias de Usuário e Cenários de Teste
 
-Os cenários especificam o comportamento esperado a partir do código e dos testes existentes; não são resultados de testes executados pela dupla.
-
 ## HU01 — Cadastro de peças, revisões, BOM e substitutos
 **Como** projetista, **quero** cadastrar peças com revisões e montar listas de materiais (BOM) com itens substitutos, **para** manter a estrutura do produto organizada e ter alternativas quando um componente não puder ser usado.
 - **Cenário 1 — Sucesso com permissão:** Dado que estou autenticado com permissão para alterar BOM e cadastrar substitutos / Quando adiciono um item válido na BOM e cadastro uma peça substituta / Então o item e o substituto ficam salvos e disponíveis na lista de materiais.
@@ -11,13 +9,13 @@ Os cenários especificam o comportamento esperado a partir do código e dos test
 ## HU02 — Transferência e movimentação de estoque
 **Como** estoquista, **quero** transferir itens de estoque entre localizações e registrar movimentações de estoque com controle de lote, série e validade, **para** manter o saldo físico organizado sem registrar operações inválidas.
 - **Cenário 1 — Transferência válida:** Dado que existe um item disponível em estoque em uma localização válida / Quando realizo a transferência para outra localização com quantidade válida / Então o saldo é movimentado para o destino e a transferência fica registrada.
-- **Cenário 2 — Bloqueio em operação inválida:** Dado que a localização de destino é estrutural, a quantidade é zero ou negativa, ou o item está fora de estoque com `STOCK_ALLOW_OUT_OF_STOCK_TRANSFER` desabilitado / Quando tento transferir o item / Então o sistema recusa a operação por validação.
+- **Cenário 2 — Bloqueio em operação inválida:** Dado que um item está fora de estoque, a localização de destino é estrutural ou a quantidade informada é inválida / Quando tento realizar a operação de transferência ou movimentação / Então o sistema bloqueia a operação e retorna erro de validação.
 - *Evidências:* `src/backend/InvenTree/stock/models.py` (`StockItem.move()`), `stock/api.py` (`StockTransfer`), `stock/serializers.py` e `stock/test_api.py` (`test_transfer`).
 
 ## HU03 — Leitura de códigos de barras de peças e fornecedores
 **Como** estoquista, **quero** ler códigos de barras internos ou de fornecedores pelo leitor ou câmera, **para** identificar itens rapidamente e manter o registro do que foi lido.
-- **Cenário 1 — Código reconhecido:** Dado que o código corresponde a um registro reconhecido e acessível e `BARCODE_STORE_RESULTS` está habilitado / Quando faço a leitura / Então o sistema encontra a correspondência e tenta registrar o sucesso no histórico.
-- **Cenário 2 — Código não reconhecido:** Dado que nenhum plugin identifica o código (nenhum plugin selecionado) e `BARCODE_STORE_RESULTS` está habilitado / Quando realizo a leitura / Então a API retorna HTTP 400 e tenta gravar a falha no histórico.
+- **Cenário 1 — Código reconhecido:** Dado que o código de barras corresponde a um item, localização ou fornecedor reconhecido pelo sistema / Quando faço a leitura do código / Então o sistema encontra a correspondência e registra a leitura no histórico.
+- **Cenário 2 — Código não reconhecido:** Dado que o código lido não corresponde a nenhum registro ou plugin conhecido / Quando realizo a leitura do código / Então o sistema rejeita a leitura com erro de validação e grava a falha no histórico.
 - *Evidências:* `src/backend/InvenTree/plugin/base/barcodes/api.py` (`BarcodeScan`), `plugin/builtin/barcodes/`, `plugin/builtin/suppliers/`, `src/frontend/src/components/barcodes/BarcodeInput.tsx` e `plugin/base/barcodes/test_barcode.py`.
 
 ## HU04 — Consulta ao histórico de auditoria

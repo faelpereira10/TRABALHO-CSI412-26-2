@@ -7,7 +7,7 @@ Base: especificação csi412_tp.pdf, versão InvenTree 1.7.2, commit `7a137c8947
 | 2 | Autorização do software | Confirmada por Rafael |
 | 3.1 | Problema, público, usuários, funcionalidades, tecnologia, licença, versão, duas personas e JTBD | Documentados; principais artefatos conferidos; personas são inferências |
 | 3.2 | Pelo menos três acontecimentos, práticas e três conceitos de processo | Documentados; commits e changelog conferidos; totais históricos a reproduzir |
-| 4 | 4 RF, 4 RNF, 4 histórias, 8 cenários | Presentes; evidências principais conferidas; cenários corrigidos |
+| 4 | 4 RF, 4 RNF, 4 histórias, 8 cenários | Presentes; evidências principais conferidas; textos sincronizados com Pedro (ressalvas abaixo) |
 | 5 | 5 diagramas, pelo menos 5 correspondências | 5 diagramas e 8 correspondências; código conferido nos pontos indicados; renderização Mermaid a conferir |
 | 6 | Proposta, MVP e análise de impacto | Documentados e relacionados a RF-3, HU03 e sequência |
 | 7 | Branch, commits, PR, evidências, revisão | Confirmados no [PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1), aprovado por DuarteCPedro e integrado |
@@ -40,3 +40,9 @@ git diff --stat 7a137c8947e5c781d2f4a28b2ae55acbc2af054e a5e9067be5cf9c0597365a4
 As estatísticas podem divergir conforme normalização de nomes, filtro de tags e critérios de contagem; se divergirem, registrar o critério e ajustar os números. Conferir os cinco diagramas renderizados nas páginas de UML, os links das evidências e a compreensão das decisões por ambos os integrantes.
 
 A revisão remota foi estática, não execução do software ou da suíte de testes. Não se afirma que todos os links externos, detalhes da análise ou cenários tenham sido executados ou validados por usuários. A dupla deve fazer a conferência final exigida pelo professor.
+
+## Sincronização com a documentação da dupla
+
+Por solicitação de Rafael, as pastas 01-discovery, 02-processo e 03-requisitos foram sincronizadas integralmente com o [commit de Pedro](https://github.com/DuarteCPedro/TRABALHO-CSI412-26-2/commit/cf80cca84af928172d471099d3ccefc58d0be8b3), preservando o conteúdo original de cada arquivo. As evidências adicionais da revisão anterior permanecem disponíveis no histórico Git: [requisitos](https://github.com/faelpereira10/TRABALHO-CSI412-26-2/blob/bdffb9fa32c9c25c30f018cfedcb112f0b698aeb/03-requisitos/requisitos.md), [histórico](https://github.com/faelpereira10/TRABALHO-CSI412-26-2/blob/bdffb9fa32c9c25c30f018cfedcb112f0b698aeb/05-evolucao/acontecimentos_relevantes.md) e [sobre o software](https://github.com/faelpereira10/TRABALHO-CSI412-26-2/blob/bdffb9fa32c9c25c30f018cfedcb112f0b698aeb/01-discovery/sobre_software.md).
+
+Ressalvas técnicas para interpretar os cenários preservados: o histórico de códigos de barras depende de `BARCODE_STORE_RESULTS` estar habilitado; a transferência de itens fora de estoque depende de `STOCK_ALLOW_OUT_OF_STOCK_TRANSFER`. Os perfis das personas são inferidos dos artefatos, não entrevistas. Essas observações não alteram os textos escolhidos pela dupla.

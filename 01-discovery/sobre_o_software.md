@@ -40,6 +40,3 @@
 
 * **Versão/release analisada:**
   * **Release `1.7.2` (Commit has: `7a137c8`):** Versão congelada como base para o trabalho, seguindo o versionamento do projeto para garantir que futuras atualizações no repositório não invalidem os diagramas e as evidências levantadas.
-
-
-Para as referências da versão congelada, consultar [Sobre o software](sobre_software.md) e [Personas e JTBD](personas_jtbd.md). Os perfis são sínteses da investigação, não entrevistas realizadas pela dupla.
