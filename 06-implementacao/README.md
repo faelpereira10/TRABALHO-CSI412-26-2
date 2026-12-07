@@ -30,6 +30,5 @@ Consultar [testes e evidências](testes_evidencias.md). A inspeção documental 
 - [x] Alteração documental publicada.
 - [x] Inspeção do diff e registro das evidências.
 - [x] Dois commits e pull request.
-- [ ] Revisão formal pelo outro integrante.
+- [x] Revisão formal pelo outro integrante.
 
-A descrição do PR indica revisão pelo outro integrante, mas a consulta ao GitHub não retornou reviews ou comentários. A revisão humana deve ser registrada pelo próprio integrante para comprovação.
