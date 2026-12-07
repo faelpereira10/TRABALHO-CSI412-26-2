@@ -1,4 +1,4 @@
-# 6.1 — Proposta de evolução
+## Proposta de evolução
 
 ## Problema e usuários afetados
 
@@ -20,6 +20,3 @@ Corrigir a referência para `POST /api/barcode/`, esclarecer as condições de c
 
 Reduzir dúvidas e possíveis erros de integração, melhorando a precisão da documentação. Prioridade média, pelo baixo esforço e benefício esperado. Não há medição de incidentes de usuários; a oportunidade decorre da inconsistência observada nos artefatos.
 
-## Relação com a investigação
-
-A proposta se relaciona ao [RF-3](../03-requisitos/requisitos.md), à [HU03](../03-requisitos/historias_usuario.md) e ao [diagrama de sequência](../04-uml/diagramas_comportamentais.md). A intervenção foi implementada e aprovada no [PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1).
