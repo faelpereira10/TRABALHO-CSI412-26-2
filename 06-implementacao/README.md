@@ -1,7 +1,5 @@
 # Implementação experimental
 
-Seção 7 do trabalho — InvenTree 1.7.2.
-
 ## Intervenção realizada
 
 Foi atualizado o arquivo `docs/docs/barcodes/custom.md`, corrigindo a referência ao endpoint de leitura de códigos de barras, incluindo um exemplo de requisição POST autenticada e esclarecendo o fluxo de seleção de plugins. Nenhum arquivo de código executável ou banco de dados foi alterado.
@@ -23,23 +21,3 @@ Foi atualizado o arquivo `docs/docs/barcodes/custom.md`, corrigindo a referênci
 ## Verificação
 
 Consultar [testes e evidências](testes_evidencias.md). A inspeção documental confirma que a alteração está restrita ao arquivo previsto e que o exemplo e a descrição correspondem aos artefatos analisados. Não foram executados testes funcionais pela IA.
-
-## Andamento
-
-- [x] Branches preparadas.
-- [x] Alteração documental publicada.
-- [x] Inspeção do diff e registro das evidências.
-- [x] Dois commits e pull request.
-- [x] Revisão formal pelo outro integrante.
-
-
-- [x] Merge concluído.
-
-## Revisão e integração
-
-Pedro Coelho (`DuarteCPedro`) registrou uma revisão com estado **APPROVED** em 06/12/2026 às 22:10:42 (horário de Brasília). O PR foi integrado em 06/12/2026 às 22:11:20, conforme os registros do GitHub.
-
-- [Aprovação e histórico do PR](https://github.com/faelpereira10/InvenTree-COPY-/pull/1)
-- [Commit de merge — a5e9067](https://github.com/faelpereira10/InvenTree-COPY-/commit/a5e9067be5cf9c0597365a4618e4117d9e68beac)
-
-A intervenção experimental está concluída. A aprovação refere-se à alteração documental; não comprova execução de testes funcionais.
