@@ -1,4 +1,4 @@
-# Software Archaeology — InvenTree
+# Engenharia de Software — InvenTree
 
 Trabalho prático de Engenharia de Software I (CSI412) — UFOP/ICEA — 2026/2.
 
