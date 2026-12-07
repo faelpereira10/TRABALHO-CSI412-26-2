@@ -29,4 +29,4 @@ A intervenção trata uma inconsistência observada com impacto técnico reduzid
 - O diff deve se limitar à documentação prevista.
 - A verificação e a revisão do outro integrante devem ser registradas no GitHub.
 
-Status: planejamento; critérios ainda não executados.
+Status: alteração publicada no [PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1). Critérios técnicos conferidos por inspeção estática; revisão humana ainda pendente de registro. Consultar [evidências](../06-implementacao/testes_evidencias.md).

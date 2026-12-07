@@ -36,3 +36,13 @@ Não foram executados testes do software pela IA. Este registro deverá ser atua
 **Resultado utilizado:** restauração dos arquivos originais da dupla a partir do repositório de Pedro Coelho, preservando os textos e diagramas Mermaid, organização das oito pastas e redação dos índices e de duas questões éticas fundamentadas na análise existente.
 
 **Verificação:** comparação com a estrutura e o conteúdo do relatório `arquivos_organizados.pdf` e com os arquivos do repositório original. Os documentos preservados não foram revalidados integralmente no código nesta etapa. A dupla deverá revisar as evidências e completar o registro de usos anteriores de IA que não estejam neste histórico.
+
+## Implementação experimental e verificação
+
+**Prompt:** "oq devo corrigir no arquivo faça o passo a passo completo mas sem muita explicação". O usuário apresentou em seguida o link do [PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1).
+
+**Resultado utilizado:** instruções para alterar o arquivo custom.md, exemplo HTTP e descrição da lógica de seleção dos plugins, além de comandos Git e organização das evidências.
+
+**Verificação:** Rafael publicou as alterações em dois commits. A IA consultou o diff real, o serializer, o código da API, a documentação de autenticação e os testes existentes. A comparação confirmou o escopo documental. Não foram executados testes funcionais; a revisão formal de Pedro não foi encontrada no GitHub.
+
+**Resultado descartado/ajustado:** não se considerou a indicação de revisão marcada na descrição do PR como comprovação de uma review formal. Não foram registradas execuções de testes inexistentes.

@@ -30,4 +30,4 @@ A intervenção é documental e não pretende alterar o comportamento funcional 
 | Divergência de versão | Fixar a linha de base no commit 7a137c894. |
 | Alterar arquivos não previstos | Conferir git diff e revisar o pull request. |
 
-A análise é preliminar. A confirmação do impacto efetivo depende do diff final e da revisão. Nenhum teste de execução foi realizado nesta etapa.
+O [diff do PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1/files) confirma que apenas o arquivo documental previsto foi alterado. A revisão humana ainda está pendente de registro. Nenhum teste de execução foi confirmado.
