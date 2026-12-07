@@ -1,7 +1,5 @@
 # 4. Requisitos do Software
 
-**Base usada:** InvenTree `1.7.2` (commit `7a137c894`, tag `1.7.2`).
-
 ## Requisitos Funcionais
 - **RF-1 — Cadastro de peças, revisões e listas de materiais (BOM):** O sistema deve permitir cadastrar peças em categorias, controlar revisões de um mesmo produto e montar listas de materiais (BOM) com itens opcionais e peças substitutas.
   - *Evidências:* `src/backend/InvenTree/part/models.py`, `src/frontend/src/tables/bom/BomTable.tsx`, `part/test_bom_item.py` e `docs/docs/part/`.
