@@ -41,14 +41,11 @@ As respostas da IA foram utilizadas como apoio, e não como evidência do projet
 Entre os procedimentos de verificação estão:
 
 - Consulta ao código-fonte e à documentação do [repositório oficial do InvenTree](https://github.com/inventree/InvenTree/tree/7a137c8947e5c781d2f4a28b2ae55acbc2af054e), utilizando a versão analisada.
-- Conferência das branches, do commit de referência e do estado do repositório com comandos como `git branch -a`, `git log -1 --oneline` e `git status`.
 - Consulta ao histórico Git para fundamentar a análise da evolução e das práticas de desenvolvimento.
 - Comparação das alterações por meio de `git diff` e dos arquivos modificados no GitHub.
 - Verificação do comportamento descrito na documentação a partir dos arquivos `api.py`, `serializers.py`, `BarcodeScanDialog.tsx` e dos testes existentes.
 - Revisão da intervenção pelo outro integrante, com aprovação formal no [Pull Request #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1) e posterior integração à branch de referência.
 
-Os comandos complementares para reprodução das estatísticas históricas e conferência do diff estão disponíveis em [revisao_final.md](../revisao_final.md). Os resultados da inspeção documental estão registrados em [testes e evidências](../06-implementacao/testes_evidencias.md).
-
 Como a intervenção foi exclusivamente documental, a validação concentrou-se na correspondência entre a documentação, o código-fonte e o diff. Não há execução de testes funcionais confirmada.
 
-As decisões finais, a implementação no fork e a aprovação do pull request ficaram sob responsabilidade da dupla.
+
