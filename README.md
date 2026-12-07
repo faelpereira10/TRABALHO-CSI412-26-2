@@ -14,7 +14,7 @@ Professor: Igor Muzetti Pereira.
 InvenTree, sistema livre de gestão de estoque e componentes.
 
 - [Projeto original](https://github.com/inventree/InvenTree)
-- [Versão analisada: 1.7.2](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/InvenTree/version.py)
+- [Versão analisada: 1.7.2](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/InvenTree/version.py)
 - Commit de referência: `7a137c8947e5c781d2f4a28b2ae55acbc2af054e`.
 - [Fork para intervenção experimental](https://github.com/faelpereira10/InvenTree-COPY-)
 - [Branch de referência](https://github.com/faelpereira10/InvenTree-COPY-/tree/baseline-1.7.2)

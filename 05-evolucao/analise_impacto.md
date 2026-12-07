@@ -16,10 +16,10 @@ A intervenção é documental e não pretende alterar o comportamento funcional 
 
 ## Artefatos relacionados
 
-- [Documentação](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/docs/docs/barcodes/custom.md)
-- [Backend](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/plugin/base/barcodes/api.py)
-- [Frontend](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/frontend/src/components/barcodes/BarcodeScanDialog.tsx)
-- [Testes](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/plugin/base/barcodes/test_barcode.py)
+- [Documentação](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/docs/docs/barcodes/custom.md)
+- [Backend](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/plugin/base/barcodes/api.py)
+- [Frontend](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/frontend/src/components/barcodes/BarcodeScanDialog.tsx)
+- [Testes](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/plugin/base/barcodes/test_barcode.py)
 
 ## Riscos e mitigação
 

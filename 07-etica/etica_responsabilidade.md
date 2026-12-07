@@ -6,7 +6,7 @@
 
 **Responsabilidade do engenheiro:** verificar os controles de acesso, aplicar o princípio do menor privilégio, proteger credenciais e tratar vulnerabilidades de maneira responsável.
 
-**Evidências:** [regras de acesso](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/users/ruleset.py), [permissões](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/users/permissions.py) e [SECURITY.md](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/SECURITY.md). 
+**Evidências:** [regras de acesso](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/users/ruleset.py), [permissões](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/users/permissions.py) e [SECURITY.md](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/SECURITY.md). 
 
 ## 2. Privacidade e auditoria
 
@@ -14,4 +14,4 @@
 
 **Responsabilidade do engenheiro:** limitar a coleta ao necessário, restringir o acesso aos registros de auditoria e definir políticas adequadas de retenção e proteção dos dados.
 
-**Evidências:** [modelo de auditoria](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/audit/models.py), [API de auditoria](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/audit/api.py) e [testes de auditoria](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/audit/tests.py). 
+**Evidências:** [modelo de auditoria](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/audit/models.py), [API de auditoria](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/audit/api.py) e [testes de auditoria](https://github.com/inventree/InvenTree/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/audit/tests.py). 
