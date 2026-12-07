@@ -7,7 +7,7 @@ Professor: Igor Muzetti Pereira.
 ## Integrantes
 
 - Rafael Pereira da Silveira
-- Pedro Coelho
+- Pedro Henrique Duarte Coelho
 
 ## Software analisado
 
