@@ -1,4 +1,4 @@
-# 6.2 — Produto Mínimo Viável (MVP)
+# Produto Mínimo Viável (MVP)
 
 ## Escopo
 
@@ -28,5 +28,3 @@ A intervenção trata uma inconsistência observada com impacto técnico reduzid
 - O exemplo deve apresentar método, endpoint, autenticação e corpo compatíveis com a API.
 - O diff deve se limitar à documentação prevista.
 - A verificação e a revisão do outro integrante devem ser registradas no GitHub.
-
-Status: alteração publicada no [PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1). Critérios técnicos conferidos por inspeção estática; revisão formal registrada por Pedro Coelho, seguida de merge na branch baseline-1.7.2. Consultar [evidências](../06-implementacao/testes_evidencias.md).
