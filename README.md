@@ -28,20 +28,6 @@ Investigar o funcionamento, os usuários, os requisitos, a arquitetura e o hist�
 
 Melhorar a documentação técnica da integração de códigos de barras, corrigindo a referência ao endpoint da API, esclarecendo a seleção dos plugins e acrescentando um exemplo de requisição. A intervenção é documental e não exige alterações nas regras de negócio ou no banco de dados.
 
-## Organização e andamento
-
-| Seção | Conteúdo | Situação |
-|---|---|---|
-| [01-discovery](01-discovery/) | Software, personas e JTBD | Publicado; revisão técnica registrada |
-| [02-processo](02-processo/) | Histórico e processo de desenvolvimento | Publicado; revisão técnica registrada |
-| [03-requisitos](03-requisitos/) | Requisitos, histórias e cenários | Publicado; revisão técnica registrada |
-| [04-uml](04-uml/README.md) | Quatro diagramas e sete correspondências com o código | Publicado; cobertura parcial da seção 5 |
-| [05-evolucao](05-evolucao/README.md) | Proposta, MVP e análise de impacto | Publicado; revisão técnica registrada |
-| [06-implementacao](06-implementacao/README.md) | Alteração, verificações, commits, PR e revisão | Concluído: intervenção revisada e integrada |
-| [07-etica](07-etica/etica_responsabilidade.md) | Questões éticas e responsabilidade | Redigido; evidências conferidas |
-| [08-ia](08-ia/ia.md) | Registro do uso de IA | Registrado; conferência final pela dupla |
-| Apresentação | Slides e roteiro | Pendente |
-
 ## Instruções para consultar a intervenção
 
 A alteração foi realizada no fork, na branch `docs/barcode-improvement`, comparada à branch `baseline-1.7.2`. O arquivo alterado é `docs/docs/barcodes/custom.md`. Consulte o [pull request #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1) e as [evidências da implementação](06-implementacao/README.md). O PR foi aprovado por Pedro Coelho (DuarteCPedro) e integrado à branch `baseline-1.7.2`. Consulte o [commit de merge](https://github.com/faelpereira10/InvenTree-COPY-/commit/a5e9067be5cf9c0597365a4618e4117d9e68beac).
