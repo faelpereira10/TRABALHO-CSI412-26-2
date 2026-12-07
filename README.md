@@ -33,11 +33,3 @@ Melhorar a documentação técnica da integração de códigos de barras, corrig
 A alteração foi realizada no fork, na branch `docs/barcode-improvement`, comparada à branch `baseline-1.7.2`. O arquivo alterado é `docs/docs/barcodes/custom.md`. Consulte o [pull request #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1) e as [evidências da implementação](06-implementacao/README.md). O PR foi aprovado por Pedro Coelho (DuarteCPedro) e integrado à branch `baseline-1.7.2`. Consulte o [commit de merge](https://github.com/faelpereira10/InvenTree-COPY-/commit/a5e9067be5cf9c0597365a4618e4117d9e68beac).
 
 Não é necessário executar o servidor para consultar a alteração documental. A validação documental por inspeção estática está registrada na seção 7. Não há execução de testes funcionais confirmada.
-
-## Evidências
-
-As conclusões devem ser sustentadas por artefatos reais do projeto. Os textos auxiliados por IA serão revisados pela dupla; a IA não é fonte de evidência.
-
-**Escolha do software:** autorizada pelo professor, conforme confirmação de Rafael. A revisão técnica documental está registrada em [revisão final](revisao_final.md). Restam a conferência da dupla, a apresentação e a entrega.
-
-A análise original da dupla foi preservada a partir do [repositório de origem da documentação](https://github.com/DuarteCPedro/TRABALHO-CSI412-26-2), em conformidade com o relatório `arquivos_organizados.pdf`. A publicação não substitui a revisão das evidências pela dupla.
