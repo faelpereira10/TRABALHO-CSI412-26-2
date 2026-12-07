@@ -28,3 +28,11 @@ As alternativas de criar funcionalidades de estoque, alterar mensagens da interf
 A IA consultou arquivos reais do fork no commit de referência, especialmente version.py, custom.md, api.py, BarcodeScanDialog.tsx e test_barcode.py. Rafael apresentou a saída do terminal confirmando as branches e o commit de referência. A dupla ainda deve revisar as afirmações, verificar as referências e registrar as verificações finais e a revisão humana.
 
 Não foram executados testes do software pela IA. Este registro deverá ser atualizado conforme o trabalho evoluir.
+
+## Restauração da documentação existente
+
+**Prompt:** "cria todos os arquivos com suas devidas informações sem criar muita ideias apenas oq se pede a descrição do trabalho e seguindo ao máximo possível a analise ja feita enviada no arquivo arquivos_organizados".
+
+**Resultado utilizado:** restauração dos arquivos originais da dupla a partir do repositório de Pedro Coelho, preservando os textos e diagramas Mermaid, organização das oito pastas e redação dos índices e de duas questões éticas fundamentadas na análise existente.
+
+**Verificação:** comparação com a estrutura e o conteúdo do relatório `arquivos_organizados.pdf` e com os arquivos do repositório original. Os documentos preservados não foram revalidados integralmente no código nesta etapa. A dupla deverá revisar as evidências e completar o registro de usos anteriores de IA que não estejam neste histórico.

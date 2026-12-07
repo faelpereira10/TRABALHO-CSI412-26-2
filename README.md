@@ -7,7 +7,7 @@ Professor: Igor Muzetti Pereira.
 ## Integrantes
 
 - Rafael Pereira da Silveira
-- Segundo integrante: nome a confirmar pela dupla.
+- Pedro Coelho
 
 ## Software analisado
 
@@ -32,14 +32,14 @@ Melhorar a documentação técnica da integração de códigos de barras, corrig
 
 | Seção | Conteúdo | Situação |
 |---|---|---|
-| 01-discovery | Software, personas e JTBD | A publicar e revisar |
-| 02-processo | Histórico e processo de desenvolvimento | A publicar e revisar |
-| 03-requisitos | Requisitos, histórias e cenários | A publicar e revisar |
-| 04-uml | Diagramas e correspondências com o código | A publicar e revisar |
-| 05-evolucao | Proposta, MVP e análise de impacto | Em elaboração |
-| 06-implementacao | Alteração, verificações, commits, PR e revisão | Pendente |
-| 07-etica | Questões éticas e responsabilidade | Pendente |
-| 08-ia | Registro do uso de IA | Em elaboração |
+| [01-discovery](01-discovery/README.md) | Software, personas e JTBD | Publicado; revisar |
+| [02-processo](02-processo/README.md) | Histórico e processo de desenvolvimento | Publicado; revisar |
+| [03-requisitos](03-requisitos/README.md) | Requisitos, histórias e cenários | Publicado; revisar |
+| [04-uml](04-uml/README.md) | Diagramas e correspondências com o código | Publicado; revisar |
+| [05-evolucao](05-evolucao/README.md) | Histórico, proposta, MVP e análise de impacto | Publicado; revisar |
+| [06-implementacao](06-implementacao/README.md) | Alteração, verificações, commits, PR e revisão | Branches preparadas; intervenção pendente |
+| [07-etica](07-etica/README.md) | Questões éticas e responsabilidade | Redigido; revisar |
+| [08-ia](08-ia/ia.md) | Registro do uso de IA | Em elaboração |
 | Apresentação | Slides e roteiro | Pendente |
 
 ## Instruções para consultar a intervenção
@@ -52,4 +52,6 @@ Não é necessário executar o servidor para consultar a alteração documental.
 
 As conclusões devem ser sustentadas por artefatos reais do projeto. Os textos auxiliados por IA serão revisados pela dupla; a IA não é fonte de evidência.
 
-Status: documentação em construção. A validação da escolha do software pelo professor e os dados completos da dupla ainda precisam ser confirmados.
+Status: documentação em construção. A validação da escolha do software pelo professor ainda precisa ser confirmada.
+
+A análise original da dupla foi preservada a partir do [repositório de origem da documentação](https://github.com/DuarteCPedro/TRABALHO-CSI412-26-2), em conformidade com o relatório `arquivos_organizados.pdf`. A publicação não substitui a revisão das evidências pela dupla.
