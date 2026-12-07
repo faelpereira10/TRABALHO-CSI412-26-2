@@ -51,7 +51,7 @@ flowchart LR
 flowchart TB
     subgraph Front["Frontend (src/frontend/src)"]
         UI["pages, views, tables, forms e components"]
-        ApiFront["states, hooks e api.ts"]
+        ApiFront["states, hooks e integração HTTP"]
     end
 
     subgraph Back["Backend (src/backend/InvenTree)"]
@@ -143,16 +143,20 @@ classDiagram
         +DateTime timestamp
     }
 
-    PartCategory "1" --> "*" Part : classifica
-    Part "1" --> "*" BomItem : compõe BOM
+    PartCategory "0..1" --> "*" Part : classifica
+    Part "1" --> "*" BomItem : peça pai
+    Part "1" --> "*" BomItem : componente
     BomItem "1" --> "*" BomItemSubstitute : aceita substituto
     Part "1" --> "*" BomItemSubstitute : alternativa
 
     Part "1" --> "*" StockItem : estocado em
-    StockLocation "1" --> "*" StockItem : armazena
+    StockLocation "0..1" --> "*" StockItem : armazena
     Order <|-- TransferOrder
-    StockLocation "1" --> "*" TransferOrder : origem e destino
+    StockLocation "0..1" --> "*" TransferOrder : origem
+    StockLocation "0..1" --> "*" TransferOrder : destino
 
     Group "1" --> "*" RuleSet : define papéis
-    StockItem "1" ..> "*" AuditLogEntry : gera histórico
+    StockItem ..> AuditLogEntry : gera histórico
 ```
+
+Os diagramas são recortes conceituais; a relação de auditoria é uma dependência de comportamento, não uma chave estrangeira direta. As cardinalidades opcionais foram conferidas nos campos `Part.category`, `StockItem.location`, `TransferOrder.take_from` e `TransferOrder.destination`.

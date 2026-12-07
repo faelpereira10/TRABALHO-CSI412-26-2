@@ -54,3 +54,13 @@ Não foram executados testes do software pela IA. Este registro deverá ser atua
 **Verificação:** a IA consultou o [PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1) e sua lista de reviews, confirmando a aprovação de Pedro Coelho (`DuarteCPedro`) e o [commit de merge](https://github.com/faelpereira10/InvenTree-COPY-/commit/a5e9067be5cf9c0597365a4618e4117d9e68beac) na branch de referência. A documentação acadêmica foi atualizada para refletir os registros reais. A IA não realizou a aprovação nem o merge e não alterou o fork.
 
 O registro desta intervenção está completo. A dupla deve conferir se há outros usos de IA anteriores que ainda precisem ser incluídos.
+
+## Revisão técnica da documentação
+
+**Prompt:** "o professor autorizou o software agora precisamos fazer as verificações e revisões".
+
+**Resultado utilizado:** conferência da especificação, inspeção de arquivos do commit 7a137c894, revisão de requisitos, cenários, diagramas e evidências; registro da autorização informada por Rafael.
+
+**Resultados ajustados:** histórico de códigos de barras e transferência de item fora de estoque condicionados às configurações; cardinalidades opcionais; distinção entre personas inferidas e entrevistas; distinção entre estatísticas históricas originais e dados recalculados. Nenhuma execução de testes foi alegada.
+
+**Verificação:** referências concretas nos documentos e [registro de revisão final](../revisao_final.md). A IA fez inspeção estática; cabe à dupla reproduzir os números históricos, conferir o conteúdo e validar a renderização dos diagramas antes da entrega.

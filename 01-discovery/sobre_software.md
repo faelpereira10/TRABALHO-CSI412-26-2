@@ -1,7 +1,7 @@
 # 3.1. O que é o software?
 
 **Versão analisada:** InvenTree `1.7.2` (commit `7a137c894`, tag `1.7.2`).  
-As referências de código, modelos e dependências abaixo foram verificadas diretamente nesse commit. Fontes externas (documentação oficial e discussões no GitHub) estão indicadas quando usadas.
+A análise utiliza esse commit como referência. A revisão técnica conferiu os principais modelos, permissões, dependências, versão e licença. Os problemas e perfis de usuário são interpretações dos artefatos, não resultados de entrevistas. Fontes externas (documentação oficial e discussões no GitHub) estão indicadas quando usadas.
 
 ## 1. Problema que o software resolve
 O **InvenTree** é um sistema open source de gerenciamento de estoque e peças (*Inventory Management System*). Ele existe para resolver um problema comum em pequenas empresas, startups de hardware e laboratórios: o controle de estoque feito em planilhas manuais acaba gerando erros de saldo, peças perdidas e falta de histórico, enquanto ERPs comerciais costumam ser caros e difíceis de adaptar.
@@ -55,3 +55,7 @@ Verificadas em `README.md`, `src/backend/InvenTree/InvenTree/version.py`, `pypro
 - **Release:** `1.7.2` (`INVENTREE_SW_VERSION = '1.7.2'` em `src/backend/InvenTree/InvenTree/version.py`).
 - **API:** `v570` (`src/backend/InvenTree/InvenTree/api_version.py`).
 - **Commit congelado:** `7a137c894` (`7a137c8947e5c781d2f4a28b2ae55acbc2af054e`), mantido fixo como linha de base para garantir que todas as análises do trabalho permaneçam consistentes.
+
+## Evidências fixadas na versão analisada
+
+- [README](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/README.md#L39-L59); [versão](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/InvenTree/version.py); [API v570](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/InvenTree/api_version.py#L1-L4); [licença](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/LICENSE); [dependências backend](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/requirements.txt); [dependências frontend](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/frontend/package.json); [papéis](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/users/ruleset.py#L9-L38); [permissões](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/src/backend/InvenTree/users/models.py#L430-L491); [implantação](https://github.com/faelpereira10/InvenTree-COPY-/blob/7a137c8947e5c781d2f4a28b2ae55acbc2af054e/contrib/container/docker-compose.yml).

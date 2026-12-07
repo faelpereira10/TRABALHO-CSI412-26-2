@@ -22,4 +22,4 @@ Reduzir dúvidas e possíveis erros de integração, melhorando a precisão da d
 
 ## Relação com a investigação
 
-Relacionar à funcionalidade de leitura de códigos de barras e aos requisitos, histórias e diagramas correspondentes na documentação acadêmica após sua publicação e revisão.
+A proposta se relaciona ao [RF-3](../03-requisitos/requisitos.md), à [HU03](../03-requisitos/historias_usuario.md) e ao [diagrama de sequência](../04-uml/diagramas_comportamentais.md). A intervenção foi implementada e aprovada no [PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1).

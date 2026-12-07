@@ -14,7 +14,7 @@ flowchart TD
     ValLoc -->|"Não"| ErroLoc["Erro 400: Local estrutural"]
     ErroLoc --> FimErro
 
-    ValLoc -->|"Sim"| ValDisp{"Item em estoque?"}
+    ValLoc -->|"Sim"| ValDisp{"Item em estoque ou transferência fora de estoque permitida?"}
     ValDisp -->|"Não"| ErroDisp["Erro 400: Item indisponível"]
     ErroDisp --> FimErro
 
@@ -46,19 +46,29 @@ sequenceDiagram
     Estoquista->>Handler: Lê código (câmera ou leitor)
     Handler->>API: POST /api/barcode/ { barcode }
 
-    loop Consulta plugins ativos
+    loop Consulta plugins até primeiro resultado não vazio sem error
         API->>Plugins: scan(barcode, user)
-        Plugins-->>API: Resultado ou vazio
+        Plugins-->>API: Resultado, erro ou vazio
     end
 
-    alt Código não reconhecido
-        API->>DB: Salva falha (BarcodeScanResult)
+    alt Nenhum plugin selecionado
+        opt Histórico habilitado
+            API->>DB: Tenta salvar falha (BarcodeScanResult)
+        end
         API-->>Handler: HTTP 400 (Sem correspondência)
         Handler-->>Estoquista: Exibe mensagem de erro
-    else Código reconhecido
-        API->>DB: Salva sucesso (BarcodeScanResult)
+    else Correspondência bem-sucedida
+        opt Histórico habilitado
+            API->>DB: Tenta salvar sucesso (BarcodeScanResult)
+        end
         API-->>Handler: HTTP 200 (Dados do item)
         Handler->>Handler: Verifica permissão de visualização
-        Handler-->>Estoquista: Abre tela do item
+        alt Usuário tem permissão e item correspondente
+            Handler-->>Estoquista: Abre tela do item
+        else Sem correspondência acessível
+            Handler-->>Estoquista: Exibe erro
+        end
     end
 ```
+
+O diagrama de sequência representa o fluxo normal de sucesso e o caso sem plugin selecionado. A implementação também pode reter o primeiro resultado de erro de plugin e propagar `PermissionDenied`; esses caminhos excepcionais foram omitidos do diagrama simplificado. O histórico depende de `BARCODE_STORE_RESULTS`. O diagrama de atividades representa a movimentação direta `StockTransfer`, não todo o ciclo de uma ordem `TransferOrder`.

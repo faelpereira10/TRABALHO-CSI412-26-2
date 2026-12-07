@@ -1,7 +1,7 @@
 # Personas e Jobs to be Done (JTBD)
 
 **Versão analisada:** InvenTree `1.7.2` (commit `7a137c894`, tag `1.7.2`).  
-Esta análise parte da **demanda** (o problema real no dia a dia, o que a pessoa usava antes e o resultado que ela espera) para mostrar como o InvenTree atende essa necessidade na prática. Foram selecionadas as duas personas mais centrais na rotina de uso do sistema.
+Esta análise parte da **demanda** (o problema real no dia a dia, o que a pessoa usava antes e o resultado que ela espera) para mostrar como o InvenTree atende essa necessidade na prática. Foram selecionadas duas personas representativas, inferidas a partir das funcionalidades, papéis e documentação. Rotinas e alternativas anteriores são hipóteses de uso, não relatos coletados em entrevistas.
 
 ## Persona 1 — Estoquista / Operador de Almoxarifado
 - **Perfil e papéis no sistema:**
