@@ -35,10 +35,10 @@ Melhorar a documentação técnica da integração de códigos de barras, corrig
 | [01-discovery](01-discovery/) | Software, personas e JTBD | Publicado; revisão técnica registrada |
 | [02-processo](02-processo/) | Histórico e processo de desenvolvimento | Publicado; revisão técnica registrada |
 | [03-requisitos](03-requisitos/) | Requisitos, histórias e cenários | Publicado; revisão técnica registrada |
-| [04-uml](04-uml/README.md) | Diagramas e correspondências com o código | Publicado; revisão técnica registrada |
+| [04-uml](04-uml/README.md) | Quatro diagramas e sete correspondências com o código | Publicado; cobertura parcial da seção 5 |
 | [05-evolucao](05-evolucao/README.md) | Proposta, MVP e análise de impacto | Publicado; revisão técnica registrada |
 | [06-implementacao](06-implementacao/README.md) | Alteração, verificações, commits, PR e revisão | Concluído: intervenção revisada e integrada |
-| [07-etica](07-etica/README.md) | Questões éticas e responsabilidade | Redigido; evidências conferidas |
+| [07-etica](07-etica/etica_responsabilidade.md) | Questões éticas e responsabilidade | Redigido; evidências conferidas |
 | [08-ia](08-ia/ia.md) | Registro do uso de IA | Registrado; conferência final pela dupla |
 | Apresentação | Slides e roteiro | Pendente |
 

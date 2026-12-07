@@ -70,3 +70,9 @@ O registro desta intervenção está completo. A dupla deve conferir se há outr
 **Objetivo:** reproduzir os sete arquivos das pastas 01-discovery, 02-processo e 03-requisitos exatamente como fornecidos por Rafael e publicados por Pedro.
 
 **Resultado e verificação:** cópia integral dos arquivos do [commit de origem](https://github.com/DuarteCPedro/TRABALHO-CSI412-26-2/commit/cf80cca84af928172d471099d3ccefc58d0be8b3), reorganização dos caminhos e ajuste dos links internos. As complementações técnicas anteriores que não fazem parte dos textos escolhidos foram preservadas no histórico Git e as ressalvas registradas em [revisao_final.md](../revisao_final.md).
+
+## Ajuste do escopo da modelagem UML
+
+**Solicitação:** Rafael removeu conscientemente o diagrama de sequência e solicitou a atualização das referências remanescentes, sem recriá-lo.
+
+**Resultado e verificação:** foram conferidos os arquivos atuais, removida a correspondência exclusiva do diagrama retirado e ajustadas as contagens e o registro de revisão. Permanecem quatro diagramas e sete correspondências com o código. A exigência de cinco diagramas da especificação está parcialmente atendida. As evidências da intervenção de códigos de barras foram preservadas.
