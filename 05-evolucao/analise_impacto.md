@@ -1,4 +1,4 @@
-# 6.3 — Análise de impacto
+# Análise de impacto
 
 A intervenção é documental e não pretende alterar o comportamento funcional do InvenTree 1.7.2.
 
@@ -30,4 +30,4 @@ A intervenção é documental e não pretende alterar o comportamento funcional 
 | Divergência de versão | Fixar a linha de base no commit 7a137c894. |
 | Alterar arquivos não previstos | Conferir git diff e revisar o pull request. |
 
-O [diff do PR #1](https://github.com/faelpereira10/InvenTree-COPY-/pull/1/files) confirma que apenas o arquivo documental previsto foi alterado. A revisão formal foi aprovada por Pedro Coelho e a alteração integrada por meio do [commit de merge](https://github.com/faelpereira10/InvenTree-COPY-/commit/a5e9067be5cf9c0597365a4618e4117d9e68beac). Nenhum teste de execução foi confirmado.
+
